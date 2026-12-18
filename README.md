@@ -25,7 +25,7 @@ B.Sc. in Business Computing (E-Business) at ESSECT - University of Tunis (2024-2
 
 - Portfolio: [https://feditouati.tn](https://feditouati.tn)
 - CV (PDF): [https://feditouati.tn/Fedi-Touati-CV.pdf](https://feditouati.tn/Fedi-Touati-CV.pdf)
-- LinkedIn: [linkedin.com/in/fedi-touati-3a983739a](https://www.linkedin.com/in/fedi-touati-3a983739a/?locale=en)
+- LinkedIn: [linkedin.com/in/feditouati](https://www.linkedin.com/in/feditouati/)
 - Email: [number2.fedi@gmail.com](mailto:number2.fedi@gmail.com)
 
 Languages: Arabic (native), English (fluent), French (professional), German (B1). Open for software engineering roles and PFE internships starting February 2027.
